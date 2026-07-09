@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:contact_name",
+ "creation": "2026-07-08 22:25:55.853892",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "contact_name",
+  "designation",
+  "mobile",
+  "email",
+  "outlet"
+ ],
+ "fields": [
+  {
+   "fieldname": "contact_name",
+   "fieldtype": "Data",
+   "label": "contact_name",
+   "unique": 1
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Select",
+   "label": "designation",
+   "options": "Store Manager\nAssistant Store Manager\nKitchen Manager\nShift Manager\nRestaurant Manager\nSupervisor"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "mobile",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "outlet",
+   "fieldtype": "Link",
+   "label": "outlet",
+   "options": "Outlet"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-08 22:46:45.589696",
+ "modified_by": "Administrator",
+ "module": "Maintenance System",
+ "name": "Outlet Contact",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "contact_name"
+}

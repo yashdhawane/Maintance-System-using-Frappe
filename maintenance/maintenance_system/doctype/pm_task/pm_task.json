@@ -1,0 +1,82 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:task_name",
+ "creation": "2026-07-08 16:15:00.563314",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "checklist",
+  "task_name",
+  "asset_type",
+  "frequency",
+  "standard_duration_minutes",
+  "issue_classification"
+ ],
+ "fields": [
+  {
+   "fieldname": "checklist",
+   "fieldtype": "Table",
+   "label": "Checklist",
+   "options": "PM Checklist Step"
+  },
+  {
+   "fieldname": "task_name",
+   "fieldtype": "Data",
+   "label": "Task Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "asset_type",
+   "fieldtype": "Link",
+   "label": "Asset Type",
+   "options": "Asset Type"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "label": "Frequency",
+   "options": "Weekly\nMonthly\nQuarterly\nHalf Yearly\nYearly"
+  },
+  {
+   "fieldname": "standard_duration_minutes",
+   "fieldtype": "Int",
+   "label": "Standard Duration (Minutes)"
+  },
+  {
+   "fieldname": "issue_classification",
+   "fieldtype": "Link",
+   "label": "Issue Classification",
+   "options": "Issue Classification"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-09 16:21:31.992789",
+ "modified_by": "Administrator",
+ "module": "Maintenance System",
+ "name": "PM Task",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "task_name"
+}
